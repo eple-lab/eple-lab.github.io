@@ -1,7 +1,7 @@
 ---
 title: "AI이해-04 이미지 읽기: 1910이 19010이 다시 1910"
 date: 2026-11-10 21:00:00
-draft: true
+draft: false
 categories:
   - AIFFEL
 tags:
