@@ -25,7 +25,11 @@ tags:
 그래서 쉴 곳을 직접 만들었다. 여러 사람이 같은 숲을 걷는 **1인칭 멀티플레이어 힐링 웹 앱, 숲속여행**.
 
 🌲 **숲 들어가기**: [healing-forest-trip.onrender.com](https://healing-forest-trip.onrender.com/) (무료 서버라 첫 접속은 30초~1분 걸릴 수 있다)
-📂 **저장소**: [eple-lab/healing-forest-trip](https://github.com/eple-lab/healing-forest-trip) · 🎬 [시연 영상](https://github.com/user-attachments/assets/7c0b9c47-069e-4bc1-87f4-cda6547206bb)
+📂 **저장소**: [eple-lab/healing-forest-trip](https://github.com/eple-lab/healing-forest-trip) · 🎬 [시연 영상](https://cdn.jsdelivr.net/gh/eple-lab/healing-forest-trip@main/docs/video/healing-forest-trip-video.mp4)
+
+<video controls preload="metadata" playsinline style="width:100%;border-radius:8px">
+  <source src="https://cdn.jsdelivr.net/gh/eple-lab/healing-forest-trip@main/docs/video/healing-forest-trip-video.mp4" type="video/mp4">
+</video>
 
 ## 📌 한눈에 보기
 
