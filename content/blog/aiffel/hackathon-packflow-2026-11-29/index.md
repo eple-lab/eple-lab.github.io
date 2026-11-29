@@ -1,5 +1,5 @@
 ---
-title: "바이브 코딩 해커톤 「PackFlow」 프로젝트 회고: 팀장은 힘들다"
+title: "바이브 코딩 해커톤 「PackFlow」 프로젝트 회고: 우리는 이제 시작입니다"
 date: 2026-11-29 00:30:00
 draft: false
 categories:
